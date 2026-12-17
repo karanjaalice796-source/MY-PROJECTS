@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b3d2e">
+  <title>Log in | TengenezaHUB</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body class="auth-page login-page">
+  <header id="nav" class="nav"></header>
+  <main class="container auth-main login-main">
+    <div class="auth-layout login-layout">
+      <section class="auth-hero login-hero" aria-labelledby="loginHeroTitle">
+        <a class="auth-hero-brand" href="/" aria-label="TengenezaHUB home">
+          <span class="auth-brand-mark">TH</span><span>Tengeneza<span>HUB</span></span>
+        </a>
+        <div class="auth-hero-copy">
+          <p class="auth-kicker">Local help, made simple</p>
+          <h1 id="loginHeroTitle">A better way to take care of home.</h1>
+          <p>Find a skilled fundi nearby, book with confidence and keep your service updates in one place.</p>
+        </div>
+        <div class="login-flow" aria-label="How TengenezaHUB works">
+          <div class="login-flow-step">
+            <span class="login-flow-number">01</span>
+            <span><strong>Find your fundi</strong><small>Explore skills and services near you</small></span>
+          </div>
+          <div class="login-flow-step">
+            <span class="login-flow-number">02</span>
+            <span><strong>Send a booking</strong><small>Share what needs fixing and when</small></span>
+          </div>
+          <div class="login-flow-step">
+            <span class="login-flow-number">03</span>
+            <span><strong>Stay in the loop</strong><small>Follow updates from request to finish</small></span>
+          </div>
+        </div>
+        <p class="login-hero-footer">Built for Nairobi homes and the people who care for them.</p>
+      </section>
+
+      <section class="auth-content login-content" aria-labelledby="loginTitle">
+        <div class="login-content-inner">
+          <div class="auth-content-top">
+            <p class="auth-kicker">Your neighbourhood, sorted</p>
+            <span class="auth-step" aria-hidden="true">TH</span>
+          </div>
+          <h2 id="loginTitle">Welcome back</h2>
+          <p class="auth-subtitle">Log in to manage your bookings and get the help you need.</p>
+          <form id="loginForm" class="auth-form">
+            <div class="auth-field">
+              <label for="loginIdentifier">Email or phone number</label>
+              <input id="loginIdentifier" name="identifier" autocomplete="username" placeholder="name@example.com or 0712 345 678" required>
+            </div>
+            <div class="auth-field">
+              <div class="auth-label-row">
+                <label for="loginPassword">Password</label>
+                <a href="/reset-password.html">Forgot password?</a>
+              </div>
+              <div class="auth-password-wrap">
+                <input id="loginPassword" name="password" type="password" autocomplete="current-password" required>
+                <button class="auth-password-toggle" type="button" data-toggle-password="password" aria-label="Show password">Show</button>
+              </div>
+            </div>
+            <button class="auth-submit" type="submit">Log in <span class="auth-submit-arrow" aria-hidden="true">→</span></button>
+            <p id="loginError" class="auth-alert" data-auth-error role="alert" aria-live="polite"></p>
+          </form>
+
+          <div class="login-signup">
+            <span>New to TengenezaHUB?</span>
+            <a href="/register.html">Create an account</a>
+          </div>
+          <p class="login-fundi-link">Are you a fundi? <a href="/fundi-register.html">Apply to join</a></p>
+
+          <div class="login-staff">
+            <span>Staff access</span>
+            <a href="/support-login.html">Support</a>
+            <a href="/admin-login.html">Admin</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="auth-footer">TengenezaHUB · Local help, thoughtfully connected.</footer>
+  <script src="/js/app.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

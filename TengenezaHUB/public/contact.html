@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Us | TengenezaHUB</title><link rel="stylesheet" href="/css/style.css"></head>
+<body><header id="nav" class="nav"></header>
+<main class="container">
+  <section class="auth-box stack">
+    <div><p class="eyebrow dark-eyebrow">We’re listening</p><h1>Contact Us</h1><p class="muted">Send the team a message and we’ll follow up using the email address you provide.</p></div>
+    <form id="contactForm" class="card stack">
+      <div><label for="contactName">Full name</label><input id="contactName" name="name" autocomplete="name" required minlength="2"></div>
+      <div><label for="contactEmail">Email</label><input id="contactEmail" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="contactPhone">Phone <span class="muted">(optional)</span></label><input id="contactPhone" name="phone" type="tel" autocomplete="tel"></div>
+      <div><label for="contactSubject">Subject</label><input id="contactSubject" name="subject" required minlength="4" maxlength="120"></div>
+      <div><label for="contactMessage">Message</label><textarea id="contactMessage" name="message" required minlength="5" maxlength="3000"></textarea></div>
+      <button class="btn" type="submit">Send message</button>
+      <p id="contactResult" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer>TengenezaHUB · Built in Nairobi by Karanja Alice</footer>
+<script src="/js/app.js"></script><script src="/js/contact.js"></script></body></html>

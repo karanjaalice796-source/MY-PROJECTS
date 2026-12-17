@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | TengenezaHUB</title><link rel="stylesheet" href="/css/style.css"></head>
+<body><header id="nav" class="nav"></header>
+<main class="container">
+  <h1>Admin dashboard</h1><div id="stats" class="stats"></div>
+  <h2 style="margin-top:1.5rem">Fundis</h2>
+  <div class="tablewrap"><table><thead><tr><th>Fundi</th><th>Skill</th><th>Estate</th><th>Bookings</th><th>Documents</th><th>Verification</th><th>Account</th></tr></thead><tbody id="fundiRows"></tbody></table></div>
+</main>
+<section class="container" aria-labelledby="supportTeamTitle">
+  <h2 id="supportTeamTitle">Support team</h2>
+  <p class="muted">Create private support accounts. Support staff can manage help requests but cannot access admin tools.</p>
+  <form id="supportAgentForm" class="card row wrap" style="align-items:flex-end">
+    <div style="flex:1;min-width:170px"><label for="supportAgentName">Full name</label><input id="supportAgentName" name="name" autocomplete="name" required minlength="2"></div>
+    <div style="flex:1;min-width:170px"><label for="supportAgentEmail">Email</label><input id="supportAgentEmail" name="email" type="email" autocomplete="email" required></div>
+    <div style="flex:1;min-width:150px"><label for="supportAgentPhone">Phone number</label><input id="supportAgentPhone" name="phone" type="tel" inputmode="tel" placeholder="0712345678" required></div>
+    <div style="flex:1;min-width:170px"><label for="supportAgentPassword">Temporary password</label><input id="supportAgentPassword" name="password" type="password" autocomplete="new-password" minlength="12" required></div>
+    <button class="btn" type="submit">Create support account</button>
+    <p id="supportAgentError" class="form-error" role="alert" aria-live="polite"></p>
+  </form>
+  <div class="tablewrap" style="margin-top:1rem"><table><thead><tr><th>Support agent</th><th>Open or assigned tickets</th><th>Account</th></tr></thead><tbody id="supportAgentRows"></tbody></table></div>
+</section>
+<section class="container">
+  <h2>Customer accounts</h2>
+  <div class="tablewrap"><table><thead><tr><th>Customer</th><th>Email</th><th>Phone</th><th>State</th><th></th></tr></thead><tbody id="customerRows"></tbody></table></div>
+  <h2 style="margin-top:1.5rem">Bookings</h2>
+  <div class="tablewrap"><table><thead><tr><th>Booking</th><th>Customer</th><th>Fundi</th><th>When</th><th>Status</th></tr></thead><tbody id="bookingRows"></tbody></table></div>
+  <h2 style="margin-top:1.5rem">Payments</h2>
+  <p class="muted">Demo records only. These amounts are not verified M-Pesa payments or funds received.</p>
+  <div class="tablewrap"><table><thead><tr><th>Payment</th><th>Booking</th><th>Customer</th><th>Amount</th><th>Reference</th><th>Status</th></tr></thead><tbody id="paymentRows"></tbody></table></div>
+</section>
+<section class="container">
+  <h2>Website settings</h2>
+  <form id="settingsForm" class="card row wrap" style="align-items:flex-end">
+    <div style="flex:1;min-width:170px"><label for="settingSiteName">Site name</label><input id="settingSiteName" name="site_name" maxlength="80" required></div>
+    <div style="flex:2;min-width:220px"><label for="settingHeadline">Home headline</label><input id="settingHeadline" name="home_headline" maxlength="140" required></div>
+    <div style="flex:1;min-width:170px"><label for="settingEmail">Contact email</label><input id="settingEmail" name="contact_email" type="email"></div>
+    <div style="flex:1;min-width:150px"><label for="settingWhatsApp">WhatsApp</label><input id="settingWhatsApp" name="contact_whatsapp" type="tel"></div>
+    <button class="btn">Save settings</button><p id="settingsError" class="form-error" role="alert"></p>
+  </form>
+  <h2 style="margin-top:1.5rem">Contact messages</h2><div id="contactRows" class="stack"></div>
+  <h2 style="margin-top:1.5rem">Escalated support requests</h2><div id="escalationRows" class="stack"></div>
+</section>
+<section class="container">
+  <h2>Admin accounts</h2>
+  <form id="adminAccountForm" class="card row wrap" style="align-items:flex-end">
+    <div style="flex:1;min-width:170px"><label for="adminName">Full name</label><input id="adminName" name="name" required minlength="2"></div>
+    <div style="flex:1;min-width:170px"><label for="adminEmail">Email</label><input id="adminEmail" name="email" type="email" required></div>
+    <div style="flex:1;min-width:150px"><label for="adminPhone">Phone</label><input id="adminPhone" name="phone" type="tel" required></div>
+    <div style="flex:1;min-width:170px"><label for="adminPassword">Temporary password</label><input id="adminPassword" name="password" type="password" minlength="12" required></div>
+    <button class="btn">Create admin</button><p id="adminAccountError" class="form-error" role="alert"></p>
+  </form>
+  <div class="tablewrap" style="margin-top:1rem"><table><thead><tr><th>Admin</th><th>Email</th><th>Phone</th><th>State</th></tr></thead><tbody id="adminRows"></tbody></table></div>
+</section>
+<footer>TengenezaHUB · Built in Nairobi by Karanja Alice</footer>
+<script src="/js/app.js"></script><script src="/js/admin.js"></script>
+</body></html>

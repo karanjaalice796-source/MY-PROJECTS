@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Support inbox | TengenezaHUB</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header id="nav" class="nav"></header>
+  <main class="container">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow dark-eyebrow">TengenezaHUB team</p>
+        <h1>Support dashboard</h1>
+      </div>
+      <p class="muted">Pick up a request, reply, and keep its status up to date.</p>
+    </div>
+    <div class="row wrap between">
+      <div>
+        <label for="ticketStatus">Show requests</label>
+        <select id="ticketStatus" style="width:auto;min-width:180px">
+          <option value="all">All requests</option>
+          <option value="Open">Open</option>
+          <option value="In Progress">In progress</option>
+          <option value="Resolved">Resolved</option>
+        </select>
+      </div>
+      <p id="ticketSummary" class="muted" aria-live="polite"></p>
+    </div>
+    <div id="supportTickets" class="stack" style="margin-top:1rem" aria-live="polite"></div>
+  </main>
+  <footer>TengenezaHUB · Support workspace</footer>
+  <script src="/js/app.js"></script>
+  <script src="/js/support.js"></script>
+</body>
+</html>

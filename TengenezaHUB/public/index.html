@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b3d2e">
+  <meta name="description" content="Find and book trusted electricians, plumbers and other local fundis around Nairobi.">
+  <title>Find a trusted fundi near you | TengenezaHUB</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header id="nav" class="nav"></header>
+  <section class="hero">
+    <div class="container hero-layout">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">●</span> Made for Nairobi homes</p>
+        <h1>Good help is closer than you think.</h1>
+        <p class="hero-intro">Leaky tap? Lights acting up? Find a local fundi, compare your options and book when you’re ready. No awkward cold calls needed.</p>
+        <form id="searchForm" class="search">
+          <label class="sr-only" for="searchQuery">Search by service, fundi or estate</label>
+          <input id="searchQuery" name="q" placeholder="Try “Electrician in Ruaka”" autocomplete="off">
+          <label class="sr-only" for="searchSkill">Choose a service</label>
+          <select id="searchSkill" name="skill"></select>
+          <label class="sr-only" for="searchEstate">Choose an estate</label>
+          <input id="searchEstate" name="estate" list="estates" placeholder="Estate, e.g. Ruaka" autocomplete="address-level3">
+          <label class="sr-only" for="searchSort">Sort fundis</label>
+          <select id="searchSort" name="sort">
+            <option value="">Best match</option>
+            <option value="price_asc">Price: low to high</option>
+            <option value="price_desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+          </select>
+          <label class="chk"><input type="checkbox" name="top"> 4.5★ and above</label>
+          <button class="btn search-button" type="submit">Find a fundi <span aria-hidden="true">→</span></button>
+        </form>
+        <datalist id="estates"></datalist>
+      </div>
+      <aside id="how-it-works" class="hero-note" aria-label="How TengenezaHUB works">
+        <span class="hero-note-icon" aria-hidden="true">🛠️</span>
+        <h2>Getting it sorted is simple</h2>
+        <ol>
+          <li><span>1</span> Find someone nearby with the right skill</li>
+          <li><span>2</span> Check their experience, reviews and price</li>
+          <li><span>3</span> Pick a time that works for you</li>
+        </ol>
+        <p>Take a look first. Book only when it feels right.</p>
+      </aside>
+    </div>
+  </section>
+
+  <main class="container home-content">
+    <section id="services" class="service-section" aria-labelledby="servicesTitle">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow">A hand around the house</p>
+          <h2 id="servicesTitle">What needs fixing?</h2>
+        </div>
+        <p class="muted">Pick a service to see fundis who can help.</p>
+      </div>
+      <div id="serviceChips" class="service-chips" aria-label="Browse by service"></div>
+    </section>
+
+    <section id="find-a-fundi" class="results-section" aria-labelledby="resultsTitle">
+      <div class="section-heading results-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow">Good people, close by</p>
+          <h2 id="resultsTitle">Meet your local fundis</h2>
+        </div>
+        <p id="resultsSummary" class="muted" aria-live="polite">Finding fundis near you…</p>
+      </div>
+      <div id="results" class="grid" aria-live="polite" aria-busy="true"></div>
+    </section>
+
+    <section class="help-section" aria-labelledby="helpTitle">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow">Here when you need us</p>
+          <h2 id="helpTitle">A little help getting started</h2>
+        </div>
+        <p class="muted">Not sure what to do next? We’ve got you.</p>
+      </div>
+      <div class="tools-grid">
+        <article class="card tool-card estimator-card">
+          <span class="tool-icon" aria-hidden="true">💰</span>
+          <div>
+            <h3>Wondering what it might cost?</h3>
+            <p class="muted">Get a rough estimate for common jobs before you book.</p>
+          </div>
+          <form id="estForm" class="estimate-form">
+            <label class="sr-only" for="estimateDescription">Describe the job you need done</label>
+            <input id="estimateDescription" name="description" placeholder="e.g. Install 4 CCTV cameras" required>
+            <button class="btn sm" type="submit">Get estimate</button>
+          </form>
+          <p id="estOut" class="estimate-output" aria-live="polite"></p>
+          <small class="muted">A guide only — your fundi will confirm the final price.</small>
+        </article>
+        <article class="card tool-card sos-card">
+          <span class="tool-icon" aria-hidden="true">🚨</span>
+          <div>
+            <h3>Something urgent?</h3>
+            <p class="muted">For a burst pipe or a sparking socket, we’ll help find an available fundi.</p>
+          </div>
+          <button id="sosBtn" class="btn red" type="button">Find urgent help</button>
+          <small class="muted">You’ll need a customer account to send an SOS.</small>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>TengenezaHUB <span aria-hidden="true">·</span> A local idea by Karanja Alice, Nairobi</footer>
+  <script src="/js/app.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

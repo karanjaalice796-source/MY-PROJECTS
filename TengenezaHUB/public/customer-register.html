@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b3d2e">
+  <title>Customer sign up | TengenezaHUB</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body class="auth-page">
+  <header id="nav" class="nav"></header>
+  <main class="container auth-main">
+    <div class="auth-layout">
+      <section class="auth-hero" aria-labelledby="customerHeroTitle">
+        <a class="auth-hero-brand" href="/" aria-label="TengenezaHUB home">
+          <span class="auth-brand-mark">TH</span><span>Tengeneza<span>HUB</span></span>
+        </a>
+        <div class="auth-hero-copy">
+          <p class="auth-kicker">For your home and your time</p>
+          <h1 id="customerHeroTitle">Get the right fix, without the runaround.</h1>
+          <p>Find a nearby professional, see the details and book when you’re ready.</p>
+        </div>
+        <ul class="auth-benefits" aria-label="Customer account benefits">
+          <li><span class="auth-benefit-check" aria-hidden="true">✓</span> Compare local fundis</li>
+          <li><span class="auth-benefit-check" aria-hidden="true">✓</span> Keep bookings together</li>
+          <li><span class="auth-benefit-check" aria-hidden="true">✓</span> Get help from support</li>
+        </ul>
+      </section>
+      <section class="auth-content" aria-labelledby="customerTitle">
+        <div class="auth-content-inner">
+          <div class="auth-content-top"><p class="auth-kicker">Customer account</p><span class="auth-step" aria-hidden="true">01</span></div>
+          <h2 id="customerTitle">Let’s get you started</h2>
+          <p class="auth-subtitle">Create an account to find and book trusted local help.</p>
+          <form id="registerForm" data-role="customer" class="auth-form">
+            <input type="hidden" name="role" value="customer">
+            <div class="auth-field"><label for="customerName">Full name</label><input id="customerName" name="name" autocomplete="name" placeholder="e.g. Wanjiku Njeri" required minlength="2"></div>
+            <div class="auth-field"><label for="customerEmail">Email address</label><input id="customerEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+            <div class="auth-grid-2">
+              <div class="auth-field"><label for="customerPhone">Phone number</label><input id="customerPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0712 345 678" required></div>
+              <div class="auth-field"><label for="customerEstate">Your estate <span class="muted">(optional)</span></label><input id="customerEstate" name="estate" list="estates" autocomplete="address-level3" placeholder="e.g. Ruaka"></div>
+            </div>
+            <datalist id="estates"></datalist>
+            <div class="auth-field">
+              <label for="customerPassword">Password</label>
+              <div class="auth-password-wrap"><input id="customerPassword" name="password" type="password" autocomplete="new-password" minlength="8" required><button class="auth-password-toggle" type="button" data-toggle-password="password" aria-label="Show password">Show</button></div>
+            </div>
+            <div class="auth-field">
+              <label for="customerConfirmPassword">Confirm password</label>
+              <div class="auth-password-wrap"><input id="customerConfirmPassword" name="confirm_password" type="password" autocomplete="new-password" minlength="8" required><button class="auth-password-toggle" type="button" data-toggle-password="password confirmation" aria-label="Show password confirmation">Show</button></div>
+            </div>
+            <button class="auth-submit" type="submit">Create customer account <span class="auth-submit-arrow" aria-hidden="true">→</span></button>
+            <p id="err" class="auth-alert" role="alert" aria-live="polite"></p>
+          </form>
+          <div class="auth-divider"><span>Already have an account?</span></div>
+          <p class="auth-switch"><a href="/login.html">Log in</a> · <a href="/register.html">Choose a different account type</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="auth-footer">TengenezaHUB · Local help, thoughtfully connected.</footer>
+  <script src="/js/app.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3d2e"><title>Support staff login | TengenezaHUB</title>
+<link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/auth.css"></head>
+<body class="auth-page"><header id="nav" class="nav"></header>
+<main class="container auth-main"><div class="auth-layout">
+  <section class="auth-hero" aria-labelledby="supportHeroTitle">
+    <a class="auth-hero-brand" href="/" aria-label="TengenezaHUB home"><span class="auth-brand-mark">TH</span><span>Tengeneza<span>HUB</span></span></a>
+    <div class="auth-hero-copy"><p class="auth-kicker">Here when people need a hand</p><h1 id="supportHeroTitle">Good support makes every connection stronger.</h1><p>Help customers and fundis work through questions, bookings and the moments that need a little extra care.</p></div>
+    <ul class="auth-benefits" aria-label="Support tools"><li><span class="auth-benefit-check" aria-hidden="true">✓</span> Keep requests organised</li><li><span class="auth-benefit-check" aria-hidden="true">✓</span> Follow a clear conversation</li><li><span class="auth-benefit-check" aria-hidden="true">✓</span> Escalate when it matters</li></ul>
+  </section>
+  <section class="auth-content" aria-labelledby="supportTitle"><div class="auth-content-inner">
+    <div class="auth-content-top"><p class="auth-kicker">TengenezaHUB team</p><span class="auth-step" aria-hidden="true">SP</span></div>
+    <h2 id="supportTitle">Support staff sign in</h2><p class="auth-subtitle">Log in to pick up requests and help our community.</p>
+    <form id="loginForm" data-login-role="support" class="auth-form">
+      <div class="auth-field"><label for="supportIdentifier">Work email or phone</label><input id="supportIdentifier" name="identifier" autocomplete="username" placeholder="name@example.com or 0712 345 678" required></div>
+      <div class="auth-field"><div class="auth-label-row"><label for="supportPassword">Password</label><a href="/reset-password.html">Forgot password?</a></div>
+        <div class="auth-password-wrap"><input id="supportPassword" name="password" type="password" autocomplete="current-password" required><button class="auth-password-toggle" type="button" data-toggle-password="password" aria-label="Show password">Show</button></div>
+      </div>
+      <button class="auth-submit" type="submit">Open support inbox <span class="auth-submit-arrow" aria-hidden="true">→</span></button>
+      <p id="err" class="auth-alert" role="alert" aria-live="polite"></p>
+    </form>
+    <div class="auth-note"><span class="auth-note-mark" aria-hidden="true">i</span><span>Support accounts are created by an administrator. If you haven’t received access, contact your team admin.</span></div>
+    <div class="auth-divider"><span>Not support staff?</span></div>
+    <p class="auth-switch"><a href="/login.html">Customer and fundi login</a> · <a href="/admin-login.html">Admin login</a></p>
+  </div></section>
+</div></main>
+<footer class="auth-footer">TengenezaHUB · Private support staff access.</footer>
+<script src="/js/app.js"></script><script src="/js/auth.js"></script></body></html>
