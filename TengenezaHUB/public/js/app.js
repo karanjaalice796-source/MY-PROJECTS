@@ -63,7 +63,17 @@ function avatar(f, big) {
   const initials = f.name.split(' ').map((w) => w[0]).slice(0, 2).join('').toUpperCase();
   return `<div class="${cls}">${esc(initials)}</div>`;
 }
-const fmtDate = (d) => new Date(d + 'T00:00:00').toLocaleDateString('en-KE', { weekday: 'short', day: 'numeric', month: 'short' });
+const fmtDate = (d) => {
+  const date = typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)
+    ? new Date(`${d}T00:00:00Z`)
+    : new Date(d);
+  return new Intl.DateTimeFormat('en-KE', {
+    weekday: 'short',
+    day: 'numeric',
+    month: 'short',
+    timeZone: 'Africa/Nairobi'
+  }).format(date);
+};
 
 function renderNav() {
   const u = getUser();
